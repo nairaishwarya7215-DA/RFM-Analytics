@@ -22,7 +22,7 @@ An online gift retailer wants to understand which customer segments bring in the
 | Overview – Customer tab | Total customers and customer retention by segment; customers by month, quarter and year |
 | RFM | Segment table (customers, revenue, average R, F and M scores), segments by average customer value, churned % by month, quarter and year |
 
-Dashboard screenshots: Attached in the [screenshots](screenshots) folder.
+Dashboard screenshots: Attached in the [screenshots](https://github.com/nairaishwarya7215-DA/RFM-Analytics/tree/main/RFM%20Analytics/screenshots) folder.
 
 ## Tools & Tech Stack
 Excel · Power Query · Python (pandas, Jupyter) · Power BI (DAX) · GitHub · RFM segmentation
