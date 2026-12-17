@@ -33,7 +33,7 @@ Excel · Power Query · Python (pandas, Jupyter) · Power BI (DAX) · GitHub · 
 [Online Retail II – UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets/Online%20Retail%20II)
 
 ## Business Requirements
-Full business requirements: [BRD](docs/BRD.pdf)
+Full business requirements: [BRD](https://github.com/nairaishwarya7215-DA/RFM-Analytics/blob/main/RFM%20Analytics/docs/BRD.pdf)
 
 ---
 © 2026 Aishwarya. Shared for portfolio viewing only; please do not reuse without permission.
