@@ -1,4 +1,4 @@
-# IKEA Gifting Customer Analytics Dashboard
+# RFM Customer Analytics Dashboard
 
 Customer revenue, retention and RFM segmentation analysis for an online gift retailer.
 
